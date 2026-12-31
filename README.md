@@ -10,8 +10,6 @@ Repositório de estudos do curso da DevSuperior, do Prof. Nelio Alves, com exerc
 - `aula/` — projeto Spring Boot inicial da aula, com sua própria estrutura Maven (`pom.xml`, `mvnw` e `src/`)
 - `pom.xml` — configuração Maven do projeto principal
 
-> Observação: o `pom.xml` da raiz ainda contém marcadores de conflito de merge (`<<<<<<< HEAD` / `>>>>>>>`) de um merge não resolvido, então o projeto principal não compila até esse conflito ser resolvido manualmente.
-
 ## Tecnologias utilizadas
 
 - Java 17
@@ -28,7 +26,7 @@ cd curso-devsuperior/aula
 ./mvnw spring-boot:run
 ```
 
-Para o projeto principal da raiz, antes é preciso resolver o conflito de merge no `pom.xml` mencionado acima.
+O projeto principal da raiz pode ser compilado com `./mvnw compile` a partir da raiz do repositório.
 
 ## Autor
 
